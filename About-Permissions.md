@@ -4,3 +4,8 @@ Some users have asked about why some of my add-ons have certain permissions. Som
 This permission is required so that the add-on can view and modify parts of the Facebook website. In this case, the add-on needs this permission in order to scan the page for the like buttons and hide them.
 
 **This add-on does not log your visit to Facebook, nor does it track or capture your login data.**
+
+## Access your data for sites in the facebookcorewwwi.onion domain
+This permission is required so that the add-on can view and modify parts of the Facebook website if you are connecting to Facebook via the onion address. Generally, this only applies to users of the Tor browser. In this case, the add-on needs this permission in order to scan the page for the like buttons and hide them.
+
+**This add-on does not log your visit to Facebook, nor does it track or capture your login data.**
