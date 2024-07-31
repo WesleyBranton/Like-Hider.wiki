@@ -1,1 +1,1 @@
-Welcome to the Like Hider for Facebook wiki!
+Welcome to the Like Hider wiki!
